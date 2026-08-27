@@ -25,7 +25,7 @@ let package = Package(
   dependencies: [
     // The framework, pinned EXACTLY — pre-1.0 minors are breaking by family
     // convention, so an upgrade is a deliberate re-pin commit.
-    .package(url: "https://github.com/modaal-agent/duet.git", exact: "0.2.1"),
+    .package(url: "https://github.com/modaal-agent/duet.git", exact: "0.6.0"),
     .package(url: "https://github.com/modaal-agent/CombineRIBs.git", from: "2.1.0"),
   ],
   targets: [
