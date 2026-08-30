@@ -48,7 +48,7 @@ Recipes live in [docs/](docs/), one page per recipe:
 ```swift
 dependencies: [
   .package(url: "https://github.com/modaal-agent/duet-migration.git",
-           .upToNextMinor(from: "0.1.0")),
+           .upToNextMinor(from: "0.3.0")),
 ],
 targets: [
   .target(name: "App", dependencies: [
@@ -59,7 +59,13 @@ targets: [
 
 This package resolves `duet` by URL at an exact tag. Pre-1.0 minors are
 breaking by family convention, so moving to a newer framework tag is a
-deliberate re-pin commit here.
+deliberate re-pin commit here — `0.3.0` pins `duet` `0.7.0`, and
+[CHANGELOG.md](CHANGELOG.md) states which framework tag each release carries.
+
+Pin this package and the framework in one change. SwiftPM version-solves an app
+tree and every package it reaches as one graph, so an app declaring both `duet`
+and `duet-migration` fails to resolve — before compiling anything, including
+targets that link neither package — when the two name different framework tags.
 
 ## License
 
