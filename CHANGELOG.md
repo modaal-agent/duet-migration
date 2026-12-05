@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.3.1] — 2026-12-05
+
+The Duet framework pin moves to `0.7.1`. No API change, no behavior change and
+no source edit in `DuetCombineRIBsMigration`.
+
+### Changed — the framework pin moves to `0.7.1`
+
+`exact: "0.7.1"` in `Package.swift`, with `Package.resolved` regenerated. Duet
+`0.7.1` changes `DuetTesting`'s `WorkerTester` only: `finish()` waits until the
+worker's `run()` returns, bounded by time. This package names only
+`DuetShells.Working` and `CombineRIBs.InteractorScope`, so the shim compiled
+against the new framework unchanged.
+
+Verified before the cut on the iOS simulator lane (Xcode 27.2, iOS 27.2): the
+library and the test target build against the new pin and the four bracket
+receipts pass (resolved set: duet `0.7.1`, CombineRIBs `2.2.0`).
+
+An adopting app moves both pins in one change: a tree that declares `duet` and
+`duet-migration` cannot take Duet `0.7.1` while pinning `0.3.0` here.
+
 ## [0.3.0] — 2026-08-30
 
 The Duet framework pin moves to `0.7.0`. No API change, no behavior change and
