@@ -4,7 +4,7 @@ CombineRIBs coexistence helpers for [Duet](https://github.com/modaal-agent/duet)
 adopters — the migration kit a legacy RIBs app adds **for the duration of its
 migration and deletes at the end**.
 
-> **Status: pre-release, current line 0.3.0**, pinning Duet `0.7.0` (`exact:`)
+> **Status: pre-release, current line 0.3.1**, pinning Duet `0.7.1` (`exact:`)
 > and the frozen [CombineRIBs](https://github.com/modaal-agent/CombineRIBs)
 > fork from `2.1.0`. One product, `DuetCombineRIBsMigration`; iOS 16 floor,
 > swift-tools-version 6.0. [CHANGELOG.md](CHANGELOG.md) states which framework
@@ -66,7 +66,7 @@ targets: [
 
 This package resolves `duet` by URL at an exact tag. Pre-1.0 minors are
 breaking by family convention, so moving to a newer framework tag is a
-deliberate re-pin commit here — `0.3.0` pins `duet` `0.7.0`, and
+deliberate re-pin commit here — `0.3.1` pins `duet` `0.7.1`, and
 [CHANGELOG.md](CHANGELOG.md) states which framework tag each release carries.
 
 Pin this package and the framework in one change. SwiftPM version-solves an app

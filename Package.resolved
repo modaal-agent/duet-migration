@@ -1,5 +1,5 @@
 {
-  "originHash" : "387bd5483d875dda3e7e2d970c731667fb7e18235d3707c21e9218690b68d2d3",
+  "originHash" : "0e3747f93d0a21ed9baad07d5c5e69df97b32d5d8c0464ac4a65843e5aafd069",
   "pins" : [
     {
       "identity" : "combineribs",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/modaal-agent/duet.git",
       "state" : {
-        "revision" : "69bd3b0d8c578a4a75f078767fbb84375a1975be",
-        "version" : "0.7.0"
+        "revision" : "835967133c7bb43a80fe714d45822b03006a68e1",
+        "version" : "0.7.1"
       }
     }
   ],
